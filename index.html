@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>متجر إلياس — بيع قوالب مواقع ويب</title>
+  <meta name="description" content="موقع لعرض وبيع قوالب مواقع ويب جاهزة.">
+  <style>
+    :root {
+      --bg: #0f1724; --card: #111827; --accent: #3b82f6; --muted: #9ca3af; --radius: 14px;
+      font-family: 'Tajawal', sans-serif;
+    }
+    body {margin:0; background:var(--bg); color:white; line-height:1.6;}
+    a {color:var(--accent); text-decoration:none;}
+    header {display:flex; justify-content:space-between; align-items:center; padding:20px; background:#1e293b;}
+    .logo {display:flex; align-items:center;}
+    .logo svg {height:30px; width:auto;}
+    nav a {margin-inline:10px; color:var(--muted);}
+    nav a:hover {color:var(--accent);}
+    .section {max-width:1100px; margin:auto; padding:40px 20px;}
+    .card {background:var(--card); border-radius:var(--radius); padding:20px; margin-top:20px;}
+    h1,h2,h3 {margin-top:0;}
+    .products {display:grid; grid-template-columns:repeat(auto-fit, minmax(280px, 1fr)); gap:18px;}
+    .product {background:rgba(255,255,255,0.03); border-radius:var(--radius); padding:14px;}
+    form {display:flex; flex-direction:column; gap:10px;}
+    input, textarea {padding:10px; border:none; border-radius:var(--radius); background:#1f2937; color:white;}
+    button {padding:10px 14px; border:none; border-radius:var(--radius); background:var(--accent); color:white; font-weight:bold; cursor:pointer;}
+    button:hover {opacity:0.9;}
+    footer {text-align:center; color:var(--muted); padding:20px; background:#1e293b; margin-top:40px;}
+  </style>
+</head>
+<body>
+  <header>
+    <div class="logo">
+      <!-- Logo in English -->
+      <svg viewBox="0 0 120 40" xmlns="http://www.w3.org/2000/svg">
+        <rect width="120" height="40" rx="6" ry="6" fill="#0f1724"/>
+        <text x="60" y="25" font-family="Tajawal, sans-serif" font-size="14" fill="#3b82f6" text-anchor="middle" font-weight="700">
+          Ilyass Web Store
+        </text>
+      </svg>
+    </div>
+    <nav>
+      <a href="#home">الرئيسية</a>
+      <a href="#products">قوالب للبيع</a>
+      <a href="#contact">تواصل</a>
+    </nav>
+  </header>
+
+  <!-- الصفحة الرئيسية -->
+  <section class="section" id="home">
+    <h1>مرحبا بك في متجر إلياس 🌐</h1>
+    <p>هنا يمكنك تصفح وشراء قوالب مواقع جاهزة لمشروعك الشخصي أو لمقاولاتك. جميع المواقع سريعة، متجاوبة وجاهزة للاستخدام.</p>
+    <a href="#products" style="display:inline-block;background:var(--accent);color:white;padding:10px 14px;border-radius:var(--radius);margin-top:10px;">شاهد القوالب ↓</a>
+  </section>
+
+  <!-- صفحة القوالب للبيع -->
+  <section class="section" id="products">
+    <h2>قوالب مواقع جاهزة للبيع</h2>
+    <div class="products">
+      <div class="product">
+        <h3>🌟 قالب خدمات — Ilyass Services</h3>
+        <p>قالب جاهز للمقاولين والحرفيين (سباكة، كهرباء، حلاقة...). السعر: 300 درهم</p>
+      </div>
+      <div class="product">
+        <h3>🍞 قالب مخبزة — Pain Maison</h3>
+        <p>موقع بسيط يعرض أنواع الخبز بالخميرة البلدية وصور المنتجات. السعر: 400 درهم</p>
+      </div>
+      <div class="product">
+        <h3>💇‍♂️ قالب صالون — Chic Style</h3>
+        <p>عرض الخدمات مع نظام حجز بسيط. السعر: 350 درهم</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- صفحة التواصل -->
+  <section class="section" id="contact">
+    <h2>تواصل معي</h2>
+    <p>لأي استفسار أو طلب تصميم خاص، راسلني عبر البريد الإلكتروني أو Instagram فقط 👇</p>
+    <div class="card">
+      <form onsubmit="event.preventDefault(); alert('تم إرسال الرسالة بنجاح!')">
+        <input type="text" placeholder="الإسم" required>
+        <input type="email" placeholder="البريد الإلكتروني" value="telesamsnug@gmail.com" required>
+        <textarea rows="4" placeholder="الرسالة" required></textarea>
+        <button type="submit">إرسال</button>
+      </form>
+      <p style="margin-top:10px;">
+        أو تواصل مباشرة عبر: 
+        <a href="https://www.instagram.com/198cl/" target="_blank">Instagram</a> | 
+        <a href="mailto:telesamsnug@gmail.com">Gmail</a>
+      </p>
+    </div>
+  </section>
+
+  <footer>
+    © <span id="year"></span> Ilyass Web Store — جميع الحقوق محفوظة
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
